@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Category Detection</title>
+</head>
+<body>
+
+    <h2>Complaint Category Detection</h2>
+
+    <form action="/predict" method="POST">
+        <textarea name="complaint" rows="5" cols="50" placeholder="Enter your complaint"></textarea>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+    <h3>Predicted Category: {{ prediction }}</h3>
+    {% endif %}
+
+</body>
+</html>

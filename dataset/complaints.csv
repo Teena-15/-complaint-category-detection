@@ -1,0 +1,33 @@
+Complaint,Category
+"My internet is very slow","Internet"
+"No network signal","Network"
+"Call drops frequently","Network"
+"Unable to send SMS","SMS"
+"SMS not delivered","SMS"
+"Recharge successful but balance not updated","Recharge"
+"Recharge failed","Recharge"
+"Payment deducted but recharge not done","Payment"
+"Electricity bill payment failed","Payment"
+"Water supply is not available","Water"
+"Water leakage near my house","Water"
+"Power cut for 5 hours","Electricity"
+"Voltage fluctuation in my area","Electricity"
+"Garbage is not collected","Sanitation"
+"Road is damaged","Road"
+"Potholes on the road","Road"
+"Street light is not working","Street Light"
+"Bus arrived very late","Transport"
+"Train was cancelled","Transport"
+"Bank account transaction failed","Banking"
+"ATM cash not dispensed","Banking"
+"UPI payment failed","Banking"
+My internet is very slow,Internet
+Internet speed is very low,Internet
+WiFi is very slow,Internet
+Broadband is not working,Internet
+Network signal is weak,Internet
+Internet connection keeps disconnecting,Internet
+Unable to access websites,Internet
+Mobile data is not working,Internet
+WiFi has no internet access,Internet
+Internet is down since morning,Internet
